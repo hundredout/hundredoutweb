@@ -344,17 +344,17 @@ export function AppPage() {
           <div className="grid gap-10 lg:grid-cols-[1.05fr_0.95fr] lg:items-end">
             <div className="max-w-4xl">
             <div className="mb-5 inline-block rounded-full border border-white/10 bg-white/5 px-4 py-1.5 text-xs uppercase tracking-wider text-white/75">
-              The HundredOut Club Is Coming
+              The HundredOut Club Is Taking Shape
             </div>
             <h2 className="font-[var(--font-display)] font-semibold text-[clamp(2.5rem,6vw,5rem)] leading-[0.95] tracking-tight uppercase">
-              Gear. Perks.
+              Good People. Good Times.
               <br />
-              <span className="text-[#EE455F]">Identity.</span>
+              <span className="text-[#EE455F]">Full 100.</span>
             </h2>
             <p className="mt-6 max-w-3xl text-lg leading-relaxed text-white/70">
-              The app is free. The Club is what comes next — a membership where gear, early access, an
-              ad-free experience, and supporter identity stack up on top of it. It&apos;s not open yet. Head to
-              the Club page to get on the list as a founding member.
+              The app is free. The Club is what comes next, and it&apos;s taking shape now. It&apos;s not open
+              yet. Head to the Club page to get on the list as a founding member — you&apos;ll hear first and
+              help shape it.
             </p>
             <div className="mt-10 flex flex-col items-start gap-4 sm:flex-row sm:flex-wrap">
               <Link
@@ -375,8 +375,8 @@ export function AppPage() {
             <div className="grid gap-4">
               {[
                 "The core app stays free — scoring, GPS, and crew play.",
-                "Gear, early access, and supporter identity will live under the Club.",
-                "See the tiers and the founding-member angle on the Club page.",
+                "You earn HUNNIDs every round today. We're building ways for members to use them.",
+                "See the tiers and join the founding-member list on the Club page.",
               ].map((item) => (
                 <div key={item} className="border border-white/10 bg-white/5 p-6 text-base leading-relaxed text-white/75 backdrop-blur-sm">
                   {item}
@@ -398,7 +398,7 @@ export function AppPage() {
             <span className="text-[#EE455F]">to start.</span>
           </h2>
           <p className="mx-auto mt-6 max-w-3xl text-lg leading-relaxed text-[#0d1b28]/68">
-            Scoring, GPS, and crew features are free. The Club — and the gear that comes with it — is on the way.
+            Scoring, GPS, and crew features are free. The Club is taking shape, and founding members hear first.
           </p>
 
           <div className="mt-10 flex flex-wrap items-center justify-center gap-4">

@@ -1,6 +1,5 @@
 import { EarlyAccessSignup } from "../components/EarlyAccessSignup";
-import coreCrewBadgeImg from "../../imports/CC_2026_Badge@4x.png";
-import coreCrewBoxImg from "../../imports/GEAR/CoreCrew_2026_Box.jpg";
+import coreCrewBadgeImg from "../../imports/CoreCrew_Badge@4x.png";
 import heroGearImg from "../../imports/mainCover_CLUB_v2.jpg";
 
 const meaningPillars = [
@@ -28,29 +27,29 @@ const tiers = [
   {
     tag: "The Club",
     name: "Club Member",
-    copy: "The next step in. Club perks, events, and early looks — without the annual Core Crew box.",
+    copy: "The next step in. What comes with it is still taking shape, and founding members hear first.",
     highlight: false,
   },
   {
     tag: "The Inner Circle",
     name: "Core Crew",
-    copy: "The exclusive top tier. The annual member apparel box, the crew card, and the inside track on everything HundredOut. Strictly limited.",
+    copy: "The top tier of the Club — the inner circle for the ones who keep it full 100.",
     highlight: true,
   },
 ];
 
 const benefits = [
   {
-    title: "First In Line",
-    copy: "Founding members get in before anyone else when the Club opens.",
+    title: "Hear First",
+    copy: "Founding members get the news before anyone else as the Club comes together.",
   },
   {
-    title: "Founding Status",
-    copy: "Locked-in founding member recognition you can't get later.",
+    title: "Help Shape It",
+    copy: "We'll ask what you want from a membership. Your answers steer what we build.",
   },
   {
-    title: "Early Access Drops",
-    copy: "First look at Core Crew gear and select HundredOut releases.",
+    title: "No Strings",
+    copy: "It's a list, not a checkout. No payment and nothing to commit to.",
   },
   {
     title: "More Over Time",
@@ -73,20 +72,22 @@ export function ClubPage() {
             <div className="max-w-4xl">
               <div className="mb-6 inline-flex items-center gap-2 rounded-full border border-white/10 bg-white/5 px-4 py-2 text-xs uppercase tracking-[0.28em] text-white/75 backdrop-blur-sm">
                 <div className="h-2 w-2 animate-pulse rounded-full bg-[#EE455F]"></div>
-                Coming 2026 · Founding members forming
+                Founding members forming
               </div>
               <div className="mb-5 text-sm uppercase tracking-[0.32em] text-[#45B9ED]">
                 Good people · Good times · Full 100
               </div>
-              <h1 className="font-[var(--font-display)] text-[clamp(4.5rem,11vw,9rem)] font-black uppercase leading-[0.82] tracking-tight">
+              <h1 className="font-[var(--font-display)] text-[clamp(3.25rem,17vw,5.5rem)] font-black md:text-[clamp(4.5rem,9.6vw,6.4rem)] lg:text-[clamp(5.5rem,9.2vw,9rem)] uppercase leading-[0.82] tracking-tight">
                 The Club
                 <br />
-                Is <span className="text-[#EE455F]">Coming</span>
+                Is Taking
+                <br />
+                <span className="text-[#EE455F]">Shape</span>
               </h1>
               <p className="mt-7 max-w-2xl text-lg leading-relaxed text-white/72 md:text-xl lg:text-2xl">
-                The HundredOut Club is a membership built on good people, good times, and full 100 energy — and it comes
-                in tiers. At the top sits Core Crew: a limited inner circle with exclusive apparel shipped every year.
-                It&apos;s not open yet. Get on the list now and you&apos;re a founding member, first in when it opens.
+                The HundredOut Club is a membership built on good people, good times, and full 100 energy. It&apos;s
+                taking shape right now, with Core Crew at the top. It&apos;s not open yet. Get on the list and
+                you&apos;re a founding member: you hear first, and you help shape it.
               </p>
               <div className="mt-9 flex flex-col gap-4 sm:flex-row sm:items-center">
                 <a
@@ -117,8 +118,8 @@ export function ClubPage() {
                   </div>
                 </div>
               </div>
-              <div className="absolute -bottom-7 -right-5 hidden w-32 border border-white/10 bg-[#07131d] p-3 shadow-[0_24px_60px_rgba(0,0,0,0.25)] md:block lg:w-40">
-                <img src={coreCrewBadgeImg} alt="Core Crew 2026 badge" className="h-auto w-full object-contain" />
+              <div className="absolute -right-5 -top-7 hidden w-32 border border-white/10 bg-[#07131d] p-3 shadow-[0_24px_60px_rgba(0,0,0,0.25)] md:block lg:-bottom-7 lg:top-auto lg:w-40">
+                <img src={coreCrewBadgeImg} alt="Core Crew badge" className="h-auto w-full object-contain" />
               </div>
             </div>
           </div>
@@ -135,7 +136,7 @@ export function ClubPage() {
               <h2 className="font-[var(--font-display)] text-[clamp(2.5rem,6vw,5.4rem)] font-semibold uppercase leading-[0.92] tracking-tight text-[#0d1b28]">
                 More Than
                 <br />
-                <span className="text-[#EE455F]">Member Gear</span>
+                <span className="text-[#EE455F]">A Membership</span>
               </h2>
             </div>
             <p className="max-w-3xl text-xl leading-relaxed text-[#0d1b28]/68">
@@ -173,8 +174,8 @@ export function ClubPage() {
               </h2>
             </div>
             <p className="max-w-3xl text-xl leading-relaxed text-[#0d1b28]/68">
-              The Club has levels. Start free in the app, step up to Club Member, or go all the way to Core Crew — the
-              limited, apparel-shipping inner circle at the top of the ladder.
+              The Club has levels. Start free in the app today. Club Member and Core Crew are the steps above it, and
+              we&apos;re still working out what each one brings.
             </p>
           </div>
 
@@ -189,7 +190,7 @@ export function ClubPage() {
                 }
               >
                 {tier.highlight ? (
-                  <div className="absolute right-6 top-6 bg-[#EE455F] px-3 py-1 text-[11px] uppercase tracking-[0.24em] text-white">
+                  <div className="absolute -top-3 right-6 bg-[#EE455F] px-3 py-1 text-[11px] uppercase tracking-[0.24em] text-white">
                     Top Tier
                   </div>
                 ) : null}
@@ -215,43 +216,21 @@ export function ClubPage() {
         </div>
 
         <div className="relative mx-auto max-w-[1600px] px-6 lg:px-12">
-          <div className="mb-14 grid gap-8 lg:grid-cols-[0.85fr_1.15fr] lg:items-end">
+          <div className="grid gap-8 lg:grid-cols-[0.85fr_1.15fr] lg:items-end">
             <div>
               <div className="mb-5 inline-block rounded-full border border-[#EE455F]/40 bg-[#EE455F]/10 px-4 py-1.5 text-xs uppercase tracking-wider text-white/80">
-                Top Tier · Core Crew
+                HUNNIDs
               </div>
               <h2 className="font-[var(--font-display)] text-[clamp(2.5rem,6vw,5.4rem)] font-semibold uppercase leading-[0.92] tracking-tight">
-                The Core Crew
+                Earned
                 <br />
-                <span className="text-[#45B9ED]">2026 Box</span>
+                <span className="text-[#45B9ED]">Every Round</span>
               </h2>
             </div>
             <p className="max-w-3xl text-xl leading-relaxed text-white/70">
-              Core Crew sits at the top of the Club, and this is the reason why. Every membership ships a box of
-              exclusive, dated apparel once a year — gear you can&apos;t buy any other way. The 2026 edition is taking
-              shape now. Founding members get the first one.
+              HUNNIDs are what you stack in the HundredOut app, and you earn them every round you play today.
+              We&apos;re building ways for members to use them. Founding members hear about it first.
             </p>
-          </div>
-
-          <div className="grid gap-8 lg:grid-cols-[1.05fr_0.95fr] lg:items-center">
-            <div className="relative overflow-hidden border-[10px] border-white bg-white shadow-[0_45px_120px_rgba(0,0,0,0.45)] md:border-[12px]">
-              <img src={coreCrewBoxImg} alt="The Core Crew 2026 member box — hats, hoodie, crew card, pins, and stickers" className="h-full w-full object-cover" />
-            </div>
-            <div>
-              <div className="mb-5 inline-flex items-center gap-2 rounded-full border border-white/10 bg-white/5 px-4 py-2 text-xs uppercase tracking-[0.24em] text-white/70">
-                <div className="h-2 w-2 rounded-full bg-[#EE455F]"></div>
-                What ships in the box
-              </div>
-              <h3 className="font-[var(--font-display)] text-[clamp(2rem,4vw,3.25rem)] font-semibold uppercase leading-[0.95] tracking-tight">
-                Members-only.
-                <br />
-                <span className="text-[#EE455F]">Once a year.</span>
-              </h3>
-              <p className="mt-5 max-w-xl text-lg leading-relaxed text-white/70">
-                The dated Core Crew hats, the performance hoodie, your numbered crew card, pins, stickers — packed and
-                shipped to every member. A new box, new gear, every season you&apos;re in.
-              </p>
-            </div>
           </div>
         </div>
       </section>
@@ -263,9 +242,9 @@ export function ClubPage() {
               Why Get On The List Now
             </div>
             <h2 className="font-[var(--font-display)] text-[clamp(2.5rem,6vw,5.4rem)] font-semibold uppercase leading-[0.92] tracking-tight text-[#0d1b28]">
-              What Founding
+              Founding Members
               <br />
-              <span className="text-[#EE455F]">Members Get</span>
+              <span className="text-[#EE455F]">Shape The Club</span>
             </h2>
           </div>
 
@@ -306,7 +285,7 @@ export function ClubPage() {
             </h2>
             <p className="mt-8 max-w-3xl text-xl leading-relaxed text-white/72">
               The Club isn&apos;t open yet — and that&apos;s the point. Get your name down now and you&apos;re a founding
-              member: first in line, first access, and the first to know the moment it goes live.
+              member: the first to hear what&apos;s coming, with a say in how it comes together.
             </p>
             <a
               href="#join"
@@ -318,7 +297,7 @@ export function ClubPage() {
 
           <div className="border border-white/10 bg-white/5 p-8">
             <div className="mx-auto flex max-w-[320px] items-center justify-center">
-              <img src={coreCrewBadgeImg} alt="Core Crew 2026 founding badge" className="h-full w-full object-contain drop-shadow-[0_24px_60px_rgba(0,0,0,0.35)]" />
+              <img src={coreCrewBadgeImg} alt="Core Crew founding badge" className="h-full w-full object-contain drop-shadow-[0_24px_60px_rgba(0,0,0,0.35)]" />
             </div>
           </div>
         </div>
@@ -329,9 +308,9 @@ export function ClubPage() {
           <EarlyAccessSignup
             eyebrow="Founding Members List"
             title="Get on the list. Be a founding member."
-            description="The HundredOut Club is coming. Add your email and you're first in line when it opens — early access, founding member status, and the first word on Core Crew gear before anyone else."
+            description="The HundredOut Club is taking shape. Add your email and you're a founding member — the first to hear what we're building, and the first we ask when there's a call to make."
             ctaLabel="Claim My Spot"
-            footnote="No spam. Just the inside track on the Club, founding access, and what lands next."
+            footnote="No spam. Just the inside track on the Club and what lands next."
             theme="dark"
           />
         </div>
